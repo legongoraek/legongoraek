@@ -4,7 +4,9 @@
 
 Based in Mérida, Yucatán, Mexico. I build web and mobile products, integrate systems, and turn operational needs into practical software solutions. My background in engineering, technical projects, and process improvement informs how I design, implement, and maintain technology.
 
-[Portfolio](https://legongoraek.me/) · [GitHub Pages](https://legongoraek.github.io/) · [LinkedIn](https://www.linkedin.com/in/luisenriquegongoraek/)
+[Portafolio en español](https://legongoraek.me/) · [English portfolio](https://legongoraek.me/en/) · [LinkedIn](https://www.linkedin.com/in/luisenriquegongoraek/)
+
+**En español** · Soy ingeniero de software en Mérida, Yucatán. Desarrollo aplicaciones web y móviles e integro IA en procesos de negocio. Con [PONIA](https://ponia-omega.vercel.app/) puedes explorar qué tarea automatizar. [LicitaBot](https://licitabot-kohl.vercel.app/) muestra cómo organizo datos públicos de ComprasMX por sector.
 
 ## Bring AI into your business
 
@@ -31,11 +33,14 @@ At Camtom, I contribute to AI/LLM-enabled features, product integrations, authen
 
 ## Featured projects
 
-A selection of public demos, products, and personal projects. Demos are identified as such; links point to the product or portfolio-listed project rather than restricted repositories.
+Explore the products below or ask my [Portfolio Assistant](https://portfolio-assistant-six.vercel.app/) about my experience.
 
 | Project | What it does |
 | --- | --- |
 | [Fidelyt](https://fidelyt.com/) | Loyalty platform for businesses, with web and mobile applications. |
+| [PONIA](https://ponia-omega.vercel.app/) | AI consulting for businesses in Mexico, with a browser-based project estimator. |
+| [LicitaBot](https://licitabot-kohl.vercel.app/) | Tracks public procurement notices from ComprasMX and groups them by sector. |
+| [ProBike Mérida](https://probike.vercel.app/) | Cycling accessories and store information for riders in Mérida. |
 | [Connect to Analytics](https://github.com/legongoraek/connect-to-analytics) | Open-source Agent Skill and Node.js CLI for industrial monitoring data, historical measurements, and FFT/TWF signals. |
 | [Medular AI](https://medular-ai.vercel.app/) | Clinical EHR/RIS-PACS demo with DICOM, Orthanc, OHIF and FHIR interoperability; not clinically validated. |
 | [KYB Customs Platform](https://kyb-customs-platform.vercel.app/) | Demo for business dossiers, document review, explainable risk assessment, and foreign-trade traceability. |
@@ -46,7 +51,7 @@ A selection of public demos, products, and personal projects. Demos are identifi
 | [Horizonte Inmobiliario](https://horizonteinmobiliario.com/) | Real estate website integrated with external property management systems. |
 | [Dashboard Garmin Connect](https://dashboard-garmin-azure.vercel.app/) | Integration and visualization of Garmin activity data. |
 
-Explore additional projects, including LicitaBot, MapUniversity, and the Portfolio Assistant, on my [portfolio](https://legongoraek.me/#proyectos).
+Explore [MapUniversity](https://mapuniversity.vercel.app/) and [more projects](https://legongoraek.me/en/#proyectos).
 
 ## Technical stack
 
