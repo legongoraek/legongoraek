@@ -6,7 +6,7 @@ Based in Mérida, Yucatán, Mexico. I build web and mobile products, integrate s
 
 [Portafolio en español](https://legongoraek.me/) · [English portfolio](https://legongoraek.me/en/) · [LinkedIn](https://www.linkedin.com/in/luisenriquegongoraek/)
 
-**En español** · Soy ingeniero de software en Mérida, Yucatán. Desarrollo aplicaciones web y móviles e integro IA en procesos de negocio. Con [PONIA](https://ponia-omega.vercel.app/) puedes explorar qué tarea automatizar. [LicitaBot](https://licitabot-kohl.vercel.app/) muestra cómo organizo datos públicos de ComprasMX por sector.
+**En español** · Soy ingeniero de software en Mérida, Yucatán. Desarrollo aplicaciones web y móviles e integro IA en procesos de negocio. Con [PONIA](https://ponia.online/) puedes explorar qué tarea automatizar. [LicitaBot](https://licitabot-kohl.vercel.app/) muestra cómo organizo datos públicos de ComprasMX por sector.
 
 ## Bring AI into your business
 
@@ -38,7 +38,7 @@ Explore the products below or ask my [Portfolio Assistant](https://portfolio-ass
 | Project | What it does |
 | --- | --- |
 | [Fidelyt](https://fidelyt.com/) | Loyalty platform for businesses, with web and mobile applications. |
-| [PONIA](https://ponia-omega.vercel.app/) | AI consulting for businesses in Mexico, with a browser-based project estimator. |
+| [PONIA](https://ponia.online/) | AI consulting for businesses in Mexico, with a browser-based project estimator. |
 | [LicitaBot](https://licitabot-kohl.vercel.app/) | Tracks public procurement notices from ComprasMX and groups them by sector. |
 | [ProBike Mérida](https://probike.vercel.app/) | Cycling accessories and store information for riders in Mérida. |
 | [Connect to Analytics](https://github.com/legongoraek/connect-to-analytics) | Open-source Agent Skill and Node.js CLI for industrial monitoring data, historical measurements, and FFT/TWF signals. |
